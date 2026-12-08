@@ -16,7 +16,7 @@ val jacksonVersion = "3.3.0"
 val junitVersion = "6.1.3"
 
 dependencies {
-    implementation(platform("com.google.cloud:libraries-bom:26.94.0"))
+    implementation(platform("com.google.cloud:libraries-bom:26.95.0"))
     implementation("com.google.cloud:google-cloud-bigquery")
     implementation("ch.qos.logback:logback-classic:1.6.8")
     implementation("net.logstash.logback:logstash-logback-encoder:9.0")
