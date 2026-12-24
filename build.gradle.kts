@@ -12,7 +12,7 @@ repositories {
 }
 
 val kotestVersion = "6.2.7"
-val jacksonVersion = "3.3.0"
+val jacksonVersion = "3.3.1"
 val junitVersion = "6.1.3"
 
 dependencies {
