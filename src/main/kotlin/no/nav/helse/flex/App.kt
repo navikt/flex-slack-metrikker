@@ -25,6 +25,11 @@ fun main() {
         bigQuery.finnSisteDagsSendteSoknader().sisteDagsSoknaderTilBlocker().also { blocks.add(it) }
         blocks.add(Divider())
         bigQuery
+            .finnSisteDagsSendteSoknaderPerArbeidssituasjon()
+            .soknaderPerArbeidssituasjonTilBlock()
+            .also { blocks.add(it) }
+        blocks.add(Divider())
+        bigQuery
             .finnForrigeDagsInntektsVarsler()
             .plus(bigQuery.finnForrigeDagsForelagteOpplysningerVarsler())
             .forrigeDagsVarslerTilBlocker()
