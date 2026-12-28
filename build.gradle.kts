@@ -31,7 +31,7 @@ dependencies {
 }
 
 ktlint {
-    version.set("1.5.0")
+    version.set("2.0.0")
 }
 
 kotlin {
